@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+    
+    <title>Bulb Toggler</title>
+
+</head>
+   
+    <style>
+        body {
+            background-color: #7a7979;
+        }
+
+        .app-heading {
+            text-align: center;
+            color: white;
+            font-size: 40px;
+        }
+
+        .container {
+            border: 1px solid #000;
+            width: 300px;
+            display: block;
+            margin: 0 auto;
+            margin-top: 10px;
+            padding:20px 20px ;
+            border-radius: 10px;
+            background-color:hwb(0 11% 88% / 0.174);
+            padding-bottom: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+       
+
+        .input-btn:focus{
+            outline:none;
+            box-shadow:0 0 5px #6d94c5;
+        }
+     
+        .btn{
+            background-color: #acacad;
+            color:white;
+            border: none;
+            padding: 15px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            width: 100px;
+            margin:5px 20px ;
+        }
+
+        .btn:active{
+            transform:scale(0.95);
+        }
+
+        .btn-on{
+            background-color:lab(66.29% 23.37 32.47 / 0.929);
+        }
+
+        .btn-off{
+            background-color:#819dbf;
+            
+        }
+        
+        .btn-container {
+            display: flex;
+            justify-content:space-between ;
+            margin-top: 10px;
+        }
+        .img-bulb{
+            width:200px;
+            
+
+
+
+        }
+        @media screen and (max-width:700px){
+
+            .img-bulb{
+                width: 150px;
+            }
+        }
+
+     </style>
+
+
+<body id="app-container" id="app-container">
+
+<h1 class="app-heading">Bulb Toggler</h1>  
+
+<div class="container" id="bulb-container">
+    <img src="../images/off.png" class="img-bulb" id="img-bulb" />
+
+    <div class="btn-container">
+
+        <button class="btn btn-off" onclick="bulbOff()">Turn off</button>
+         <button class="btn btn-on" onclick="bulbOn()">Turn On</button>
+
+    </div>
+</div>
+
+<script >
+
+    function bulbOn() {
+         const bodyElement = document.getElementById("app-container");
+        bodyElement.style.backgroundColor = "#FEB05D";
+
+        
+        const headingElement = document.querySelector(".app-heading");
+        headingElement.style.color = "#ffffff";
+
+
+        const bulbContainerElement = document.getElementById("bulb-container");
+        bulbContainerElement.style.backgroundColor="#F6F0D7";
+;    
+        const bulbImgElement = document.getElementById("img-bulb");
+        bulbImgElement.src = "./images/on.png";
+
+
+
+    }
+
+    function bulbOff() {
+        const bodyElement = document.getElementById("app-container");
+        bodyElement.style.backgroundColor =" #7a7979";
+
+
+        const headingElement = document.querySelector(".app-heading");
+        headingElement.style.color = "#000000";
+
+
+        const bulbContainerElement = document.getElementById("bulb-container");
+        bulbContainerElement.style.backgroundColor="hwb(0 11% 88% / 0.174)";
+;    
+        const bulbImgElement = document.getElementById("img-bulb");
+        bulbImgElement.src = "./images/off.png";
+
+
+    }
+ 
+
+
+
+
+
+</script>
+</body>
+</html>
+
+
+</body>
+</html>

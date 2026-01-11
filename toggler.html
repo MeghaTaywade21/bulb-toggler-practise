@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head> 
-    <title>Bulb Toggler</title>
+    <title>Toggler</title>
 </head>
     <style>
         body {
@@ -52,7 +52,7 @@
 <h1 class="app-heading">Bulb Toggler</h1>  
 
 <div class="container" id="bulb-container">
-    <img src="off.png" class="img-bulb" id="img-bulb" />
+    <img src="./images/off.png" class="img-bulb" id="img-bulb" />
 
     
         <button class="btn" onclick="toggleBulb()">Toggle</button>
@@ -69,7 +69,7 @@
     function toggleBulb() {
 
      bulbState = !bulbState;
-        bulbImgElement.src = bulbState ? "on.png" : "off.png";
+        bulbImgElement.src = bulbState ? "./images/on.png" : "./images/off.png";
         bodyElement.style.backgroundColor = bulbState ? "#FEB05D" : "#7a7979";
         headingElement.style.color = bulbState ? "#ffffff" : "#000000";
         bulbContainerElement.style.backgroundColor = bulbState

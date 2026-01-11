@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <title>Bulb Toggler</title>
+</head>
+    <style>
+        body {
+            background-color: #7a7979;
+        }
+        .app-heading {
+            text-align: center;
+            color: white;
+            font-size: 40px;
+        }
+        .container {
+            border: 1px solid #000;
+            width: 300px;
+            display: block;
+            margin: 0 auto;
+            margin-top: 10px;
+            padding:20px 20px ;
+            border-radius: 10px;
+            background-color:hwb(0 11% 88% / 0.174);
+            padding-bottom: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+     .btn{
+            background-color: #3c3c81;
+            color:white;
+            border: none;
+            padding: 20px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            width: 100px;
+            margin:30px ;
+        }
+        .img-bulb{
+            width:200px;
+        }
+        @media screen and (max-width:700px){
+
+            .img-bulb{
+                width: 150px;
+            }
+        }
+
+     </style>
+<body id="app-container" id="app-container">
+
+<h1 class="app-heading">Bulb Toggler</h1>  
+
+<div class="container" id="bulb-container">
+    <img src="off.png" class="img-bulb" id="img-bulb" />
+
+    
+        <button class="btn" onclick="toggleBulb()">Toggle</button>
+        <div class="btn-container"></div>
+</div>
+
+<script >
+    const bodyElement = document.getElementById("app-container");
+    const headingElement = document.querySelector(".app-heading");
+    const bulbContainerElement = document.getElementById("bulb-container");
+    const bulbImgElement = document.getElementById("img-bulb");
+       
+    let bulbState = false;
+    function toggleBulb() {
+
+     bulbState = !bulbState;
+        bulbImgElement.src = bulbState ? "on.png" : "off.png";
+        bodyElement.style.backgroundColor = bulbState ? "#FEB05D" : "#7a7979";
+        headingElement.style.color = bulbState ? "#ffffff" : "#000000";
+        bulbContainerElement.style.backgroundColor = bulbState
+         ? "#F6F0D7"
+         : "hwb(0 11% 88% / 0.174)";
+
+       
+    }
+</script>
+</body>
+</html>
